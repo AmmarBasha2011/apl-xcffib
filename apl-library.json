@@ -3,7 +3,7 @@
  "package": "xcffib",
  "version": "1.0.0",
  "title": "مكتبة xcffib للغة APL",
- "description": "مكتبة xcffib للغة APL. كلمات عربية للغة APL تلف حزمة xcffib.",
+ "description": "ربط مكتبة XCB بلغة بايثون بأسماء عربية: البروتوكول والامتدادات.",
  "entry": "xcffib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
